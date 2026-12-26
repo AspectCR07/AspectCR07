@@ -40,7 +40,7 @@ off_duty:
   - Also: Hindi, Sanskrit, Spanish, Japanese (elementary)
 ```
 
-<img src="assets/diagnostics.svg" width="100%" alt="CGPA 9.51 out of 10, 5 internships, 11 technical projects, 7 certifications" />
+<img src="assets/diagnostics.svg" width="100%" alt="CGPA 9.53 out of 10, 5 internships, 11 technical projects, 7 certifications" />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -64,6 +64,8 @@ off_duty:
 <img src="https://img.shields.io/badge/HTML-1C2733?style=for-the-badge&logo=html5&logoColor=FFC94D" alt="HTML" />
 <img src="https://img.shields.io/badge/CSS-1C2733?style=for-the-badge&logo=css&logoColor=FFC94D" alt="CSS" />
 <img src="https://img.shields.io/badge/MySQL-1C2733?style=for-the-badge&logo=mysql&logoColor=FFC94D" alt="MySQL" />
+<img src="https://img.shields.io/badge/MongoDB-1C2733?style=for-the-badge&logo=mongodb&logoColor=FFC94D" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Snowflake-1C2733?style=for-the-badge&logo=snowflake&logoColor=FFC94D" alt="Snowflake" />
 
 **Intelligence**
 
@@ -72,11 +74,14 @@ off_duty:
 <img src="https://img.shields.io/badge/Orange-1C2733?style=for-the-badge" alt="Orange Data Mining" />
 <img src="https://img.shields.io/badge/Excel-1C2733?style=for-the-badge" alt="Microsoft Excel" />
 <img src="https://img.shields.io/badge/Power_BI-1C2733?style=for-the-badge" alt="Power BI" />
+<img src="https://img.shields.io/badge/Tableau-1C2733?style=for-the-badge" alt="Tableau" />
 
 **Launch systems**
 
 <img src="https://img.shields.io/badge/Docker-1C2733?style=for-the-badge&logo=docker&logoColor=FFC94D" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-1C2733?style=for-the-badge&logo=kubernetes&logoColor=FFC94D" alt="Kubernetes" />
 <img src="https://img.shields.io/badge/Jenkins-1C2733?style=for-the-badge&logo=jenkins&logoColor=FFC94D" alt="Jenkins" />
+<img src="https://img.shields.io/badge/Git-1C2733?style=for-the-badge&logo=git&logoColor=FFC94D" alt="Git" />
 <img src="https://img.shields.io/badge/AWS-1C2733?style=for-the-badge" alt="AWS" />
 <img src="https://img.shields.io/badge/Oracle_Cloud-1C2733?style=for-the-badge" alt="Oracle Cloud" />
 
