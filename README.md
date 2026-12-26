@@ -49,44 +49,53 @@ off_duty:
 
 <div align="center">
 
-**Core systems**
+**Languages**
 
 <img src="https://img.shields.io/badge/Python-1C2733?style=for-the-badge&logo=python&logoColor=FFC94D" alt="Python" />
 <img src="https://img.shields.io/badge/Java-1C2733?style=for-the-badge&logo=openjdk&logoColor=FFC94D" alt="Java" />
 <img src="https://img.shields.io/badge/C-1C2733?style=for-the-badge&logo=c&logoColor=FFC94D" alt="C" />
 <img src="https://img.shields.io/badge/C%2B%2B-1C2733?style=for-the-badge&logo=cplusplus&logoColor=FFC94D" alt="C++" />
 <img src="https://img.shields.io/badge/JavaScript-1C2733?style=for-the-badge&logo=javascript&logoColor=FFC94D" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Node.js-1C2733?style=for-the-badge&logo=nodedotjs&logoColor=FFC94D" alt="Node.js" />
-<img src="https://img.shields.io/badge/FastAPI-1C2733?style=for-the-badge&logo=fastapi&logoColor=FFC94D" alt="FastAPI" />
 
-**Interface and memory banks**
+**Web Development**
 
 <img src="https://img.shields.io/badge/React-1C2733?style=for-the-badge&logo=react&logoColor=FFC94D" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-1C2733?style=for-the-badge&logo=nodedotjs&logoColor=FFC94D" alt="Node.js" />
+<img src="https://img.shields.io/badge/FastAPI-1C2733?style=for-the-badge&logo=fastapi&logoColor=FFC94D" alt="FastAPI" />
 <img src="https://img.shields.io/badge/HTML-1C2733?style=for-the-badge&logo=html5&logoColor=FFC94D" alt="HTML" />
 <img src="https://img.shields.io/badge/CSS-1C2733?style=for-the-badge&logo=css&logoColor=FFC94D" alt="CSS" />
+
+**Databases & Warehousing**
+
 <img src="https://img.shields.io/badge/MySQL-1C2733?style=for-the-badge&logo=mysql&logoColor=FFC94D" alt="MySQL" />
 <img src="https://img.shields.io/badge/MongoDB-1C2733?style=for-the-badge&logo=mongodb&logoColor=FFC94D" alt="MongoDB" />
 <img src="https://img.shields.io/badge/Snowflake-1C2733?style=for-the-badge&logo=snowflake&logoColor=FFC94D" alt="Snowflake" />
 
-**Intelligence**
+**Machine Learning & Computing**
 
 <img src="https://img.shields.io/badge/OpenCV-1C2733?style=for-the-badge&logo=opencv&logoColor=FFC94D" alt="OpenCV" />
 <img src="assets/badges/matlab.svg" alt="MATLAB" />
 <img src="assets/badges/orange.svg" alt="Orange Data Mining" />
-<img src="assets/badges/microsoftexcel.svg" alt="Microsoft Excel" />
+
+**Analytics & BI**
+
 <img src="assets/badges/powerbi.svg" alt="Power BI" />
 <img src="assets/badges/tableau.svg" alt="Tableau" />
+<img src="assets/badges/microsoftexcel.svg" alt="Microsoft Excel" />
 
-**Launch systems**
+**Cloud & Infrastructure**
 
-<img src="https://img.shields.io/badge/Docker-1C2733?style=for-the-badge&logo=docker&logoColor=FFC94D" alt="Docker" />
-<img src="https://img.shields.io/badge/Kubernetes-1C2733?style=for-the-badge&logo=kubernetes&logoColor=FFC94D" alt="Kubernetes" />
-<img src="https://img.shields.io/badge/Jenkins-1C2733?style=for-the-badge&logo=jenkins&logoColor=FFC94D" alt="Jenkins" />
-<img src="https://img.shields.io/badge/Git-1C2733?style=for-the-badge&logo=git&logoColor=FFC94D" alt="Git" />
 <img src="assets/badges/amazonaws.svg" alt="AWS" />
 <img src="assets/badges/oracle.svg" alt="Oracle Cloud" />
+<img src="https://img.shields.io/badge/Docker-1C2733?style=for-the-badge&logo=docker&logoColor=FFC94D" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-1C2733?style=for-the-badge&logo=kubernetes&logoColor=FFC94D" alt="Kubernetes" />
 
-**Holographics**
+**CI/CD & Version Control**
+
+<img src="https://img.shields.io/badge/Jenkins-1C2733?style=for-the-badge&logo=jenkins&logoColor=FFC94D" alt="Jenkins" />
+<img src="https://img.shields.io/badge/Git-1C2733?style=for-the-badge&logo=git&logoColor=FFC94D" alt="Git" />
+
+**3D & Game Development**
 
 <img src="https://img.shields.io/badge/Blender-1C2733?style=for-the-badge&logo=blender&logoColor=FFC94D" alt="Blender" />
 <img src="https://img.shields.io/badge/Unreal_Engine-1C2733?style=for-the-badge&logo=unrealengine&logoColor=FFC94D" alt="Unreal Engine" />
