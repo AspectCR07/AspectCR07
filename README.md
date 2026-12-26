@@ -210,8 +210,8 @@ Converts handwriting to text using quantum neural networks, with a focus on memo
 <div align="center">
 <br />
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AspectCR07/AspectCR07/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/AspectCR07/AspectCR07/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AspectCR07/AspectCR07/refs/heads/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/AspectCR07/AspectCR07/refs/heads/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
 </picture>
 </div>
 
