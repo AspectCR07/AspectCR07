@@ -41,7 +41,7 @@ off_duty:
   - Also: Hindi, Sanskrit, Spanish, Japanese (elementary)
 ```
 
-<img src="assets/diagnostics.svg" width="100%" alt="CGPA 9.53 out of 10, 5 internships, 11 technical projects, 7 certifications" />
+<img src="assets/suit-diagnostics.svg" width="100%" alt="CGPA 9.53 out of 10, 5 internships, 11 technical projects, 7 certifications" />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
