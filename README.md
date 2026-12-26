@@ -8,7 +8,7 @@
 
 <br />
 
-<a href="https://www.linkedin.com/in/mitthilesh-d-a077a7288"><img src="https://img.shields.io/badge/LINKEDIN-A3151F?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/mitthilesh-d-a077a7288"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
 <a href="mailto:md2697@srmist.edu.in"><img src="https://img.shields.io/badge/EMAIL-A3151F?style=for-the-badge&logo=gmail&logoColor=FFC94D" alt="Email" /></a>
 <a href="https://www.instagram.com/d.mitthilesh7/"><img src="https://img.shields.io/badge/INSTAGRAM-A3151F?style=for-the-badge&logo=instagram&logoColor=FFC94D" alt="Instagram" /></a>
 <a href="https://github.com/AspectCR07?tab=repositories"><img src="https://img.shields.io/badge/REPOS-A3151F?style=for-the-badge&logo=github&logoColor=FFC94D" alt="Repositories" /></a>
@@ -71,11 +71,11 @@ off_duty:
 **Intelligence**
 
 <img src="https://img.shields.io/badge/OpenCV-1C2733?style=for-the-badge&logo=opencv&logoColor=FFC94D" alt="OpenCV" />
-<img src="https://img.shields.io/badge/MATLAB-1C2733?style=for-the-badge" alt="MATLAB" />
-<img src="https://img.shields.io/badge/Orange-1C2733?style=for-the-badge" alt="Orange Data Mining" />
-<img src="https://img.shields.io/badge/Excel-1C2733?style=for-the-badge" alt="Microsoft Excel" />
-<img src="https://img.shields.io/badge/Power_BI-1C2733?style=for-the-badge" alt="Power BI" />
-<img src="https://img.shields.io/badge/Tableau-1C2733?style=for-the-badge" alt="Tableau" />
+<img src="assets/badges/matlab.svg" alt="MATLAB" />
+<img src="assets/badges/orange.svg" alt="Orange Data Mining" />
+<img src="assets/badges/microsoftexcel.svg" alt="Microsoft Excel" />
+<img src="assets/badges/powerbi.svg" alt="Power BI" />
+<img src="assets/badges/tableau.svg" alt="Tableau" />
 
 **Launch systems**
 
@@ -83,8 +83,8 @@ off_duty:
 <img src="https://img.shields.io/badge/Kubernetes-1C2733?style=for-the-badge&logo=kubernetes&logoColor=FFC94D" alt="Kubernetes" />
 <img src="https://img.shields.io/badge/Jenkins-1C2733?style=for-the-badge&logo=jenkins&logoColor=FFC94D" alt="Jenkins" />
 <img src="https://img.shields.io/badge/Git-1C2733?style=for-the-badge&logo=git&logoColor=FFC94D" alt="Git" />
-<img src="https://img.shields.io/badge/AWS-1C2733?style=for-the-badge" alt="AWS" />
-<img src="https://img.shields.io/badge/Oracle_Cloud-1C2733?style=for-the-badge" alt="Oracle Cloud" />
+<img src="assets/badges/amazonaws.svg" alt="AWS" />
+<img src="assets/badges/oracle.svg" alt="Oracle Cloud" />
 
 **Holographics**
 
