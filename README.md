@@ -71,6 +71,13 @@ off_duty:
 <img src="https://img.shields.io/badge/MATLAB-1C2733?style=for-the-badge" alt="MATLAB" />
 <img src="https://img.shields.io/badge/Orange-1C2733?style=for-the-badge" alt="Orange Data Mining" />
 <img src="https://img.shields.io/badge/Excel-1C2733?style=for-the-badge" alt="Microsoft Excel" />
+<img src="https://img.shields.io/badge/Power_BI-1C2733?style=for-the-badge" alt="Power BI" />
+
+**Launch systems**
+
+<img src="https://img.shields.io/badge/Docker-1C2733?style=for-the-badge&logo=docker&logoColor=FFC94D" alt="Docker" />
+<img src="https://img.shields.io/badge/Jenkins-1C2733?style=for-the-badge&logo=jenkins&logoColor=FFC94D" alt="Jenkins" />
+<img src="https://img.shields.io/badge/AWS-1C2733?style=for-the-badge" alt="AWS" />
 <img src="https://img.shields.io/badge/Oracle_Cloud-1C2733?style=for-the-badge" alt="Oracle Cloud" />
 
 **Holographics**
