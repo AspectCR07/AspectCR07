@@ -9,7 +9,7 @@
 <br />
 
 <a href="https://www.linkedin.com/in/mitthilesh-d-a077a7288"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
-<a href="mailto:md2697@srmist.edu.in"><img src="https://img.shields.io/badge/EMAIL-A3151F?style=for-the-badge&logo=gmail&logoColor=FFC94D" alt="Email" /></a>
+<a href="mailto:dmitthilesh@gmail.com"><img src="https://img.shields.io/badge/EMAIL-A3151F?style=for-the-badge&logo=gmail&logoColor=FFC94D" alt="Email" /></a>
 <a href="https://www.instagram.com/d.mitthilesh7/"><img src="https://img.shields.io/badge/INSTAGRAM-A3151F?style=for-the-badge&logo=instagram&logoColor=FFC94D" alt="Instagram" /></a>
 <a href="https://github.com/AspectCR07?tab=repositories"><img src="https://img.shields.io/badge/REPOS-A3151F?style=for-the-badge&logo=github&logoColor=FFC94D" alt="Repositories" /></a>
 <img src="https://komarev.com/ghpvc/?username=AspectCR07&style=for-the-badge&color=A3151F&label=PROFILE+VIEWS" alt="Profile views" />
