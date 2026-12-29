@@ -27,7 +27,7 @@ pilot: D Mitthilesh
 current_mission: Business Analyst Intern @ Fidelity International
 base: India
 training: B.Tech CSE (AI & ML), SRM IST Kattankulathur, class of 2027
-specialty: Data pipelines, applied machine learning, workflow automation
+specialty: Applied machine learning, workflow automation, full-stack apps
 
 mission_log:
   - Automation Intern @ Leadking Air Services       # 2026
@@ -41,7 +41,7 @@ off_duty:
   - Also: Hindi, Sanskrit, Spanish, Japanese (elementary)
 ```
 
-<img src="assets/suit-diagnostics.svg" width="100%" alt="CGPA 9.53 out of 10, 5 internships, 11 technical projects, 7 certifications" />
+<img src="assets/suit-status.svg" width="100%" alt="CGPA 9.53 out of 10, 5 internships, 15 technical projects, 7 certifications" />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -56,11 +56,13 @@ off_duty:
 <img src="https://img.shields.io/badge/C-1C2733?style=for-the-badge&logo=c&logoColor=FFC94D" alt="C" />
 <img src="https://img.shields.io/badge/C%2B%2B-1C2733?style=for-the-badge&logo=cplusplus&logoColor=FFC94D" alt="C++" />
 <img src="https://img.shields.io/badge/JavaScript-1C2733?style=for-the-badge&logo=javascript&logoColor=FFC94D" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-1C2733?style=for-the-badge&logo=typescript&logoColor=FFC94D" alt="TypeScript" />
 
 **Web Development**
 
 <img src="https://img.shields.io/badge/React-1C2733?style=for-the-badge&logo=react&logoColor=FFC94D" alt="React" />
 <img src="https://img.shields.io/badge/Node.js-1C2733?style=for-the-badge&logo=nodedotjs&logoColor=FFC94D" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-1C2733?style=for-the-badge&logo=express&logoColor=FFC94D" alt="Express" />
 <img src="https://img.shields.io/badge/FastAPI-1C2733?style=for-the-badge&logo=fastapi&logoColor=FFC94D" alt="FastAPI" />
 <img src="https://img.shields.io/badge/HTML-1C2733?style=for-the-badge&logo=html5&logoColor=FFC94D" alt="HTML" />
 <img src="https://img.shields.io/badge/CSS-1C2733?style=for-the-badge&logo=css&logoColor=FFC94D" alt="CSS" />
@@ -68,11 +70,14 @@ off_duty:
 **Databases & Warehousing**
 
 <img src="https://img.shields.io/badge/MySQL-1C2733?style=for-the-badge&logo=mysql&logoColor=FFC94D" alt="MySQL" />
+<img src="https://img.shields.io/badge/SQLite-1C2733?style=for-the-badge&logo=sqlite&logoColor=FFC94D" alt="SQLite" />
 <img src="https://img.shields.io/badge/MongoDB-1C2733?style=for-the-badge&logo=mongodb&logoColor=FFC94D" alt="MongoDB" />
 <img src="https://img.shields.io/badge/Snowflake-1C2733?style=for-the-badge&logo=snowflake&logoColor=FFC94D" alt="Snowflake" />
 
 **Machine Learning & Computing**
 
+<img src="https://img.shields.io/badge/PyTorch-1C2733?style=for-the-badge&logo=pytorch&logoColor=FFC94D" alt="PyTorch" />
+<img src="https://img.shields.io/badge/scikit--learn-1C2733?style=for-the-badge&logo=scikitlearn&logoColor=FFC94D" alt="scikit-learn" />
 <img src="https://img.shields.io/badge/OpenCV-1C2733?style=for-the-badge&logo=opencv&logoColor=FFC94D" alt="OpenCV" />
 <img src="assets/badges/matlab.svg" alt="MATLAB" />
 <img src="assets/badges/orange.svg" alt="Orange Data Mining" />
@@ -106,74 +111,94 @@ off_duty:
 
 ## 🚀 Hall of Armor
 
-Every project is another suit. These are the ones worth putting on display.
+Every project is another suit. These are the ones worth putting on display. Pick a name to see the code.
 
 <table>
 <tr>
 <td width="500" valign="top">
 
-### MARK I · Logistics Automation
-Generates shipment documents (BL, AWB, GST invoices) from Excel and PDF data, with a 3D cargo stuffing visualizer. Built at Leadking Air Services.
+### MARK I · [Leadking Suite](https://github.com/AspectCR07/LeadkingIntern)
+One Windows app that runs a freight forwarding office. Reads customs PDFs, fills in the shipping documents, plans container loading in 3D and keeps every office PC in sync. Built during my internship at Leadking Air Services.
 
-`Python`
-
-</td>
-<td width="500" valign="top">
-
-### MARK II · Service Suggestions System
-Reads vehicle complaints and recommends repair services with confidence scores. Built at TVS Mobility.
-
-`Python` `React` `Node.js` `MySQL`
-
-</td>
-</tr>
-<tr>
-<td width="500" valign="top">
-
-### MARK III · ProdPilot
-Pulls scattered team feedback into one place, then uses NLP to summarize, cluster and score it for product managers.
-
-`Python` `React` `NLP`
+`Python` `SQLite` `JavaScript` `three.js`
 
 </td>
 <td width="500" valign="top">
 
-### MARK IV · Prakriti
-An assistant app for farmers that uses GIS data to make farm management recommendations more precise.
+### MARK II · [IrisPic](https://github.com/AspectCR07/IrisPic)
+A phone app that photographs the lower eyelid and estimates whether its colour suggests anaemia. AUC 0.87 on 217 people. A research project, not a medical device.
 
-`Java` `Python` `React` `MySQL`
+`PyTorch` `OpenCV` `FastAPI` `Expo`
 
 </td>
 </tr>
 <tr>
 <td width="500" valign="top">
 
-### MARK V · Anemia Detection
-A mobile app that classifies people as anemic or non-anemic from pictures of their eyes.
+### MARK III · [Quantum Secure Chat](https://github.com/AspectCR07/Quantum-Chat-Application)
+End-to-end encrypted chat with a simulated BB84 quantum key exchange for every message, on top of post-quantum cryptography. Play the eavesdropper and watch it refuse to send.
 
-`Python` `OpenCV` `Deep Learning`
+`Python` `Qiskit` `ML-KEM` `AES-256-GCM`
 
 </td>
 <td width="500" valign="top">
 
-### MARK VI · Handwriting Recognition
-Converts handwriting to text using quantum neural networks, with a focus on memory efficiency.
+### MARK IV · [Inkwell](https://github.com/AspectCR07/Inkwell)
+Turns handwriting into text in the browser, and can be trained on your own writing with a PyTorch optimizer inspired by quantum tunneling.
 
-`Python` `React` `QNN`
+`Python` `PyTorch` `TrOCR` `FastAPI`
+
+</td>
+</tr>
+<tr>
+<td width="500" valign="top">
+
+### MARK V · [Quantum-Safe](https://github.com/AspectCR07/Quantum-Safe)
+Academic certificates that can't be forged, signed with NIST's post-quantum standards and checked in the browser.
+
+`Node.js` `ML-DSA` `ML-KEM`
+
+</td>
+<td width="500" valign="top">
+
+### MARK VI · [FootStats](https://github.com/AspectCR07/FootStats)
+Live football scores, tables, lineups and player careers from 26 competitions, with no API key needed.
+
+`Node.js` `Express` `SQLite` `JavaScript`
+
+</td>
+</tr>
+<tr>
+<td width="500" valign="top">
+
+### MARK VII · [LearnToGrow](https://github.com/AspectCR07/LearnToGrow)
+Teaches investing in India from zero in 43 short lessons. Free, private and offline, on Android and Windows.
+
+`TypeScript` `React` `Capacitor` `Electron`
+
+</td>
+<td width="500" valign="top">
+
+### MARK VIII · [Prakriti](https://github.com/AspectCR07/Prakriti-Farmer_app)
+Crop and soil care for Indian farmers: crop suggestions for 16 states, soil advice, a plant disease guide and a farm diary.
+
+`Node.js` `Express` `EJS`
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>Open the vault: 5 more projects</b></summary>
+<summary><b>Open the vault: 7 more projects</b></summary>
 <br />
 
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
-| **Footstats** | Real-time football stats for players, teams, coaches and leagues | Python, React, SQL |
+| **Service Suggestions System** | Reads vehicle complaints and recommends repair services with confidence scores. Built at TVS Mobility | Python, React, Node.js, MySQL |
+| **ProdPilot** | Pulls scattered team feedback into one place, then summarizes, clusters and scores it for product managers | Python, React, NLP |
+| **[Supply Chain Dashboard](https://github.com/AspectCR07/h2s-supply-chain)** | Predicts shipping delays and combines them with weather and news risk | Python, FastAPI, XGBoost, React |
 | **Multimodal Stock Prediction** | Research comparing models that forecast stock prices from temporal patterns and text | Python, Orange |
-| **Stock Market Prediction App** | Predicts future prices from historical closing prices with a linear model | Python |
+| **[Stock Market Prediction App](https://github.com/AspectCR07/stock_predictor)** | Predicts future prices from historical closing prices with a linear model | Python |
 | **Study Recommendation Engine** | Recommends study material for neurodivergent learners | Python |
 | **Book Author Prediction** | Identifies a book's author from writing style | Python |
 
@@ -216,10 +241,10 @@ Converts handwriting to text using quantum neural networks, with a focus on memo
 ## 🔬 In the Lab
 
 ```text
-◉ Quantum neural networks for image recognition
-◉ NLP that turns unstructured feedback into decisions
-◉ Time-series forecasting with text signals
-◉ 3D visualization for real-world logistics
+◉ Optimizers inspired by quantum tunneling
+◉ Post-quantum cryptography in everyday apps
+◉ Small vision models for health screening
+◉ Automation and 3D planning for real-world logistics
 ```
 
 <div align="center">
